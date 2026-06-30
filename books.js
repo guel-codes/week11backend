@@ -103,9 +103,6 @@ app.delete("/books/:id", async (req, res) => {
         const id = parseInt(req.params.id);
         const books = await readBooks()
 
-        // 3
-        // newBooks = filter where book id != 3
-        // writeBooks(newBooks)
         const newBooks = books.filter((book) => book.id !== id)
         await writeBooks(newBooks);
 
