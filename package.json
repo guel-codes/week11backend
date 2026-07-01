@@ -10,13 +10,15 @@
     "db-create": "docker compose up -d",
     "db-start": "docker start backend-db",
     "db-stop": "docker stop backend-db",
-    "db-clear": "docker compose down"
+    "db-clear": "docker compose down",
+    "db-connect": "docker exec -it backend-db psql -U postgres -d backend-db"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1",
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "pg": "^8.22.0"
   }
 }
