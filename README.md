@@ -49,3 +49,35 @@ SELECT * FROM books;
 ## Starting App
 
 `npm run start-books`
+
+
+
+----
+# Movies
+
+```sql
+DROP TABLE IF EXISTS movies;
+
+CREATE TABLE movies (
+  id SERIAL PRIMARY KEY,
+  title TEXT NOT NULL,
+  director TEXT NOT NULL,
+  genre TEXT,
+  release_year INT,
+  is_watched BOOLEAN DEFAULT false,
+  created_at TIMESTAMP DEFAULT NOW()
+);
+
+INSERT INTO movies (title, director, genre, release_year, is_watched)
+VALUES
+('Inception', 'Christopher Nolan', 'Sci-Fi', 2010, true),
+('The Dark Knight', 'Christopher Nolan', 'Action', 2008, true),
+('Interstellar', 'Christopher Nolan', 'Sci-Fi', 2014, false),
+('Parasite', 'Bong Joon-ho', 'Thriller', 2019, true),
+('Get Out', 'Jordan Peele', 'Horror', 2017, false),
+('Mad Max Fury Road', 'George Miller', 'Action', 2015, true),
+('Hereditary', 'Ari Aster', 'Horror', 2018, false),
+('Moonlight', 'Barry Jenkins', 'Drama', 2016, true);
+
+SELECT * FROM movies;
+```

@@ -7,6 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start-books": "nodemon books.js",
     "start-server": "nodemon server.js",
+    "start-movies": "nodemon movies.js",
     "db-create": "docker compose up -d",
     "db-start": "docker start backend-db",
     "db-stop": "docker stop backend-db",
